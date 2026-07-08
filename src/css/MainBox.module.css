@@ -1,5 +1,5 @@
 .main{
-    border: solid aqua;
+    border: 0.5px solid white;
     background-color: #0F0F0F;
     display: flex;
     justify-content: space-evenly;
