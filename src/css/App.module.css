@@ -1,0 +1,14 @@
+.layout{
+    /* border: solid red; */
+    height: 50px;
+    margin: 0px;
+    border: none;
+
+}
+.mainLayout{
+    /* border: solid purple; */
+    display: flex;
+    justify-content: center;
+    height: 90%;
+    
+}
